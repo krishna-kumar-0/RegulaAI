@@ -1,0 +1,15 @@
+
+[
+  {
+    "query": "Which Officially Valid Documents can be used for customer identification?",
+    "relevant_chunk_ids": ["RBI001_P007_C01"]
+  },
+  {
+    "query": "When must an NBFC perform customer identification?",
+    "relevant_chunk_ids": ["RBI001_P022_C01"]
+  },
+  {
+    "query": "What information is required to identify beneficial owners?",
+    "relevant_chunk_ids": ["RBI001_P039_C02"]
+  }
+]

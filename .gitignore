@@ -1,0 +1,41 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated indexes and model files
+*.index
+*.faiss
+*.pkl
+*.joblib
+
+# Hugging Face cache
+.cache/
+# Regulatory source PDFs
+Data/Raw/
+
+# Generated processed data and vector index
+Data/processed/
