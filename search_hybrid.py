@@ -12,7 +12,7 @@ INDEX_FILE = Path("data/processed/regulatory.index")
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 TOP_K = 5
-RETRIEVAL_K = 10
+RETRIEVAL_K = 20
 RRF_K = 60
 
 
